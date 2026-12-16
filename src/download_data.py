@@ -9,7 +9,7 @@ def download_cmapss_data():
     """Download and extract NASA C-MAPSS dataset"""
     
     data_dir = 'data'
-    url = 'https://ti.arc.nasa.gov/c/6/'
+    url = 'https://data.nasa.gov/docs/legacy/CMAPSSData.zip'
     filename = 'CMAPSSData.zip'
     filepath = os.path.join(data_dir, filename)
     
